@@ -43,7 +43,9 @@
 .sec-6{
     display: flex;
 }
-
+.d-8{
+    margin-left: 40px;
+}
 
 
 /* ------------------hero4-start---------------------------- */
@@ -145,6 +147,7 @@
     height: 60vh;
     align-content: center;
     background: rgb(220, 246, 255);
+
 }
 .hero6-boxes{
     height: 50vh;
@@ -154,6 +157,7 @@
     gap: 50px;
     align-items: center;
     justify-content: center;
+    
 }
 .hero6-boxes-box1{
     height: 300px;
